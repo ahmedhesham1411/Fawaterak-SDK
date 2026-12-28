@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Required for Android 11+ (API 30-37) package visibility when resolving com.fawaterak.pos or custom host packages -->
+    <queries>
+        <package android:name="com.fawaterak.pos" />
+        <intent>
+            <action android:name="com.fawaterak.pos.sdk.ENTRY" />
+        </intent>
+    </queries>
+
+</manifest>
